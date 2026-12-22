@@ -85,24 +85,8 @@
 /* --- フィルムグレインは控えめに（ワインレッド上では目立つため） --- */
 .grain{ opacity:.035; }
 
-/* --- ローディング：ロゴ画像が無いため文字組みで代用 --- */
-.koln-loader{
-  display:flex; flex-direction:column; align-items:center; gap:14px;
-  text-align:center;
-}
-.koln-loader__ja{
-  font-size:clamp(14px,2vw,19px); letter-spacing:.5em; padding-left:.5em;
-  color:var(--ink-mut);
-}
-.koln-loader__name{
-  font-size:clamp(46px,9vw,96px); font-weight:600; letter-spacing:.2em;
-  padding-left:.2em; line-height:1;
-}
-.koln-loader__en{
-  font-family:var(--serif-en); font-style:italic;
-  font-size:clamp(11px,1.5vw,15px); letter-spacing:.4em; padding-left:.4em;
-  color:var(--ink-mut);
-}
+/* --- ローディング：旧サイトで使われていたケルンのロゴ画像（PNG）を表示 --- */
+.koln-loader__logo{ height:auto; width:min(440px,72vw); }
 
 /* --- style.css に直接書かれた黒系の色を、ケルンのワインレッドに差し替え --- */
 .footer{ background:#5e1c2b; }
