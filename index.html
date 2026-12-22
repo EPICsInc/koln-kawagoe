@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>鉄板焼ケルン 川越 | Teppanyaki KÖLN Kawagoe</title>
-<meta name="description" content="埼玉県川越市の鉄板焼レストラン「鉄板焼ケルン」。和牛と旬の食材を、目の前の鉄板で。">
+<meta name="description" content="1991年開業、川越駅東口から徒歩3分の鉄板焼レストラン「鉄板焼ケルン」。全席カウンター、目の前で調理するライブ感。記念日や接待、大切な方とのお食事に。">
 <meta name="robots" content="noindex,nofollow">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,12 +43,13 @@
   <nav class="gnav" id="gnav" aria-label="グローバルナビゲーション">
     <ul class="gnav__list">
       <li><a href="#top" aria-current="page"><span class="gnav__ja">トップ</span><span class="gnav__en">Top</span></a></li>
-      <li><a href="#about"><span class="gnav__ja">コンセプト</span><span class="gnav__en">Concept</span></a></li>
-      <li><a href="#menu"><span class="gnav__ja">メニュー・ドリンク</span><span class="gnav__en">Menu &amp; Drink</span></a></li>
+      <li><a href="concept.html"><span class="gnav__ja">コンセプト</span><span class="gnav__en">Concept</span></a></li>
+      <li><a href="menu.html"><span class="gnav__ja">メニュー・ドリンク</span><span class="gnav__en">Menu &amp; Drink</span></a></li>
       <li><a href="#access"><span class="gnav__ja">アクセス</span><span class="gnav__en">Access</span></a></li>
       <li><a href="#contact"><span class="gnav__ja">お問い合わせ</span><span class="gnav__en">Contact</span></a></li>
     </ul>
-    <a class="btn btn--gold gnav__reserve" href="#contact">ご予約</a>
+    <a class="btn btn--gold gnav__reserve" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ご予約</a>
+    <a class="gnav__tel" href="tel:0120251581"><small>ご予約専用フリーダイヤル</small>0120-25-1581</a>
   </nav>
 
   <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く">
@@ -59,7 +60,7 @@
 <!-- ======= Hero ======= -->
 <section class="hero" id="top">
   <div class="hero__bg">
-    <img src="assets/img/shot/cooking-teppan.jpg" alt="鉄板で焼き上げる和牛" class="hero__img" id="heroImg">
+    <img src="assets/img/k/hero.jpg" alt="鉄板の上でステーキをフランベし、炎が立ちのぼる瞬間" class="hero__img" id="heroImg">
   </div>
   <div class="hero__smoke" id="heroSmoke" aria-hidden="true">
     <img src="assets/img/smoke.png" alt="" style="--x:58%; --w:340px; --t:14s; --d:0s;   --o:.22;">
@@ -75,29 +76,55 @@
     <span class="hero__brand-en">Teppanyaki KÖLN&nbsp;&nbsp;Kawagoe</span>
   </h1>
 
+  <a class="hero__reserve" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener" aria-label="ご予約">
+    <span class="hero__reserve-in">
+      <small>Reserve</small>
+      <strong>ご予約</strong>
+    </span>
+  </a>
+
   <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
 </section>
 
-<!-- ======= ご予約・お問い合わせ ======= -->
+<!-- ======= ご予約のご案内 ======= -->
 <section class="pre-open" id="reserve">
   <div class="pre-open__inner">
     <p class="kicker reveal">Information</p>
     <h2 class="pre-open__title reveal">ご予約のご案内</h2>
     <div class="pre-open__cta reveal">
       <div class="cta-item">
-        <a class="btn btn--gold btn--lg" href="tel:0492251581">お電話でご予約</a>
-        <span class="cta-note">049-225-1581</span>
+        <a class="btn btn--gold btn--lg" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネットでご予約</a>
       </div>
       <div class="cta-item">
-        <a class="btn btn--line btn--lg" href="#contact">お問い合わせ</a>
-        <span class="cta-note">フォームからお送りいただけます</span>
+        <a class="btn btn--line btn--lg btn--tel" href="tel:0120251581">お電話でのご予約<span class="btn__tel">0120-25-1581</span></a>
       </div>
     </div>
+    <p class="cta-note reveal">※ ネットでのご予約はホットペッパーグルメ（外部サイト）へ移動します。当日および11名様以上のご予約は、お電話でお問い合わせください。</p>
+  </div>
+</section>
+
+<!-- ======= 料金の目安（2026-12 先方指定：価格概要と時間を冒頭に） ======= -->
+<section class="price-sum price-sum--2" aria-label="料金と営業時間の目安">
+  <div class="price-sum__inner">
+    <a class="price-sum__item reveal" href="menu.html#lunch">
+      <span class="price-sum__name">ランチ<small>Lunch</small></span>
+      <span class="price-sum__time">11:30〜15:00<small>ラストオーダー 14:00</small></span>
+      <span class="price-sum__price"><small>税込</small>3,080<span class="price-sum__u">円</span><span class="price-sum__u">〜</span>31,900<span class="price-sum__u">円</span></span>
+    </a>
+    <a class="price-sum__item reveal" href="menu.html#dinner">
+      <span class="price-sum__name">ディナー<small>Dinner</small></span>
+      <span class="price-sum__time">17:00〜22:00<small>ラストオーダー 21:00</small></span>
+      <span class="price-sum__price"><small>税込</small>9,680<span class="price-sum__u">円</span><span class="price-sum__u">〜</span>33,000<span class="price-sum__u">円</span></span>
+    </a>
+  </div>
+</section>
+<section class="pre-open pre-open--badges">
+  <div class="pre-open__inner">
     <ul class="pre-open__badges reveal">
-      <li><strong>川越</strong><span>Kawagoe</span></li>
-      <li><strong>鉄板焼</strong><span>Teppanyaki</span></li>
-      <li><strong>和牛</strong><span>Wagyu</span></li>
-      <li><strong>ケルン</strong><span>since —</span></li>
+      <li><strong>川越駅東口</strong><span>徒歩3分</span></li>
+      <li><strong>全席カウンター</strong><span>Counter Only</span></li>
+      <li><strong>個室・貸切</strong><span>Private Room</span></li>
+      <li><strong>1991年</strong><span>開業</span></li>
     </ul>
   </div>
 </section>
@@ -105,62 +132,97 @@
 <!-- ======= Marquee ======= -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee__track" id="marqueeTrack">
-    <span>TEPPANYAKI KÖLN&nbsp;&nbsp;—&nbsp;&nbsp;KAWAGOE&nbsp;&nbsp;—&nbsp;&nbsp;WAGYU · WINE · SAKE&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+    <span>TEPPANYAKI KÖLN&nbsp;&nbsp;—&nbsp;&nbsp;SINCE 1991&nbsp;&nbsp;—&nbsp;&nbsp;KAWAGOE&nbsp;&nbsp;—&nbsp;&nbsp;WAGYU · SEAFOOD · WINE&nbsp;&nbsp;—&nbsp;&nbsp;</span>
   </div>
 </div>
 
-<!-- ======= About ======= -->
+<!-- ======= About（2026-12-20 先方支給の店舗紹介。八重洲と同じく4行のキャッチコピーを最初に） ======= -->
 <section class="about section" id="about">
   <p class="section__ghost" aria-hidden="true">口上</p>
   <div class="about__grid">
     <div class="about__text">
       <p class="kicker reveal">About</p>
-      <h2 class="heading reveal">和牛と旬を、<br>目の前の鉄板で。</h2>
+      <h2 class="heading reveal">1991年開業・川越駅徒歩3分。<br>記念日や接待、大切な方とのお食事に。<br>全席カウンター、目の前で調理するライブ感。<br>シェフとの会話と心地よい空間が、ケルンのスパイス。</h2>
       <div class="about__body reveal">
-        <p class="wip">準備中</p>
+        <p>川越駅東口から徒歩3分。<br>全席カウンターの店内には、5～10名様でご利用いただける個室もご用意。<br>30～40名様での貸切にも対応いたします。</p>
+        <p>1950年創業、東京・高田馬場の名店「鉄板焼 大都会本館」。<br>ドイツでも展開した「Restaurant DAITOKAI」の歴史を受け継ぎ、ケルン店で経験を積んだメンバーが帰国。1991年11月、川越に「鉄板焼ケルン」を開業しました。</p>
+        <p>全席カウンターの鉄板焼ケルンは、目の前で繰り広げられる鉄板焼の臨場感が魅力です。<br>熟練の焼き手による見事な手さばき、立ち上る炎、食欲を誘う音と香り。五感で楽しむ鉄板焼をご堪能いただけます。</p>
+        <p>また、鉄板越しに交わすシェフとの会話も、鉄板焼ならではの楽しみのひとつ。<br>天井にダクトのないすっきりとした店内と、ゆったりとしたカウンターが、心地よいお食事の時間を演出します。</p>
+        <p>記念日やご接待はもちろん、ご家族やご友人とのお食事にも。<br>小さなお子様も歓迎いたします。ドレスコードもございませんので、どうぞお気軽にお越しください。</p>
+      </div>
+      <div class="about__credits reveal">
+        <p class="about__chef"><span class="about__chef-role">取締役総支配人</span>大塚陽一</p>
       </div>
       <p class="about__more reveal">
-        <a class="btn btn--line" href="#menu">メニューを見る</a>
+        <a class="btn btn--line" href="concept.html">コンセプトを見る</a>
       </p>
     </div>
     <div class="about__photos">
       <figure class="about__photo about__photo--main reveal-img" data-parallax="24">
-        <img src="assets/img/shot/dish-wagyu-plate.jpg" alt="和牛と焼き野菜" loading="lazy">
+        <img src="assets/img/k/about-interior.jpg" alt="天井にダクトのない、ゆったりとしたカウンターの店内" loading="lazy">
       </figure>
       <figure class="about__photo about__photo--sub reveal-img" data-parallax="-16">
-        <img src="assets/img/shot/drink-pouring.jpg" alt="グラスにワインを注ぐ" loading="lazy">
+        <img src="assets/img/k/about-entrance.jpg" alt="「Köln」のロゴが入った店舗入口" loading="lazy">
       </figure>
     </div>
   </div>
 </section>
 
-<!-- ======= メニュー・ドリンク ======= -->
-<section class="section menu-sec" id="menu">
-  <p class="section__ghost" aria-hidden="true">献立</p>
-  <div class="section__head">
-    <p class="kicker reveal">Menu &amp; Drink</p>
-    <h2 class="heading reveal">メニュー・ドリンク</h2>
+<!-- ======= 記念日・お誕生日のおもてなし（2026-12-20 先方支給） ======= -->
+<section class="banner" id="anniversary">
+  <div class="banner__bg" data-parallax-bg>
+    <img src="assets/img/k/icecream-flambe.jpg" alt="" loading="lazy" aria-hidden="true">
   </div>
-
-  <div class="shots reveal">
-    <figure class="shots__item reveal-img"><img src="assets/img/shot/dish-appetizer.jpg" alt="前菜の一皿" loading="lazy"></figure>
-    <figure class="shots__item reveal-img"><img src="assets/img/shot/dish-scallop.jpg" alt="帆立貝の焼き上げ" loading="lazy"></figure>
-    <figure class="shots__item reveal-img"><img src="assets/img/shot/dish-abalone.jpg" alt="鮑の焼き上げ" loading="lazy"></figure>
-    <figure class="shots__item reveal-img"><img src="assets/img/shot/beef-section.jpg" alt="和牛の断面" loading="lazy"></figure>
-  </div>
-
-  <div class="mgroup reveal">
-    <div class="mgroup__head"><h3 class="mgroup__title">コース</h3></div>
-    <p class="wip">準備中</p>
-  </div>
-
-  <div class="mgroup reveal">
-    <div class="mgroup__head"><h3 class="mgroup__title">お飲み物</h3></div>
-    <p class="wip">準備中</p>
+  <div class="banner__inner">
+    <p class="banner__kicker reveal">記念日・お誕生日のおもてなし</p>
+    <h2 class="banner__title banner__title--sm reveal">名物<br>「鉄板焼きアイスクリーム」</h2>
+    <p class="banner__lead reveal">お誕生日や記念日のお客様には、名物「鉄板焼きアイスクリーム」をグループの皆様にプレゼントいたします。<br>目の前で仕上げる、ケルンならではのデザート演出をお楽しみください。<br>ご予約の際にお申し付けください。</p>
+    <div class="pre-open__cta reveal">
+      <div class="cta-item">
+        <a class="btn btn--gold btn--lg" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネットでご予約</a>
+      </div>
+      <div class="cta-item">
+        <a class="btn btn--line btn--lg btn--tel" href="tel:0120251581">お電話でのご予約<span class="btn__tel">0120-25-1581</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ======= Access ======= -->
+<!-- ======= 下層ページへの導線 ======= -->
+<section class="section explore" id="explore">
+  <p class="section__ghost" aria-hidden="true">案内</p>
+  <div class="section__head">
+    <p class="kicker reveal">More</p>
+    <h2 class="heading reveal">ケルンを、もっと。</h2>
+  </div>
+  <div class="explore__grid">
+    <a class="ecard reveal" href="concept.html">
+      <span class="ecard__photo reveal-img">
+        <img src="assets/img/k/explore-concept.jpg" alt="" loading="lazy" aria-hidden="true">
+      </span>
+      <span class="ecard__body">
+        <span class="ecard__en">Concept</span>
+        <span class="ecard__ja">コンセプト</span>
+        <span class="ecard__desc">大都会とケルンの物語／ソムリエ紹介</span>
+        <span class="ecard__btn">詳しく見る<span class="ecard__arrow" aria-hidden="true">→</span></span>
+      </span>
+    </a>
+    <a class="ecard reveal" href="menu.html">
+      <span class="ecard__photo reveal-img">
+        <img src="assets/img/k/explore-menu.jpg" alt="" loading="lazy" aria-hidden="true">
+      </span>
+      <span class="ecard__body">
+        <span class="ecard__en">Menu &amp; Drink</span>
+        <span class="ecard__ja">メニュー／ドリンク</span>
+        <span class="ecard__desc">ランチ・ディナー・アラカルト／ワイン・ドリンク</span>
+        <span class="ecard__btn">詳しく見る<span class="ecard__arrow" aria-hidden="true">→</span></span>
+      </span>
+    </a>
+  </div>
+  <p class="swipe-hint" aria-hidden="true">スワイプでご覧いただけます</p>
+</section>
+
+<!-- ======= Access（2026-12-20 先方支給の営業情報。アクセス・駐車場・フリーダイヤルは旧サイトの記載） ======= -->
 <section class="access section" id="access">
   <p class="section__ghost" aria-hidden="true">道順</p>
   <div class="section__head">
@@ -174,12 +236,14 @@
         title="鉄板焼ケルン アクセスマップ" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
     <dl class="access__table reveal">
-      <div><dt>店名</dt><dd>鉄板焼ケルン　川越</dd></div>
+      <div><dt>店名</dt><dd>鉄板焼ケルン 川越</dd></div>
       <div><dt>住所</dt><dd>〒350-0046<br>埼玉県川越市菅原町23-1 アトランタビル2F</dd></div>
-      <div><dt>TEL</dt><dd>049-225-1581（FAX 049-225-1585）</dd></div>
-      <div><dt>営業時間</dt><dd><span class="wip">準備中</span></dd></div>
-      <div><dt>定休日</dt><dd><span class="wip">準備中</span></dd></div>
-      <div><dt>席</dt><dd><span class="wip">準備中</span></dd></div>
+      <div><dt>アクセス</dt><dd>東武東上線・JR川越駅 東口 徒歩3分<br><small>提携駐車場あり</small></dd></div>
+      <div><dt>営業時間</dt><dd>ランチ 11:30〜15:00（L.O. 14:00）<br>ディナー 17:00〜22:00（L.O. 21:00）</dd></div>
+      <div><dt>定休日</dt><dd>年末年始・その他不定期に休業あり</dd></div>
+      <div><dt>席数</dt><dd>全席カウンター<br><small>鉄板焼オープンテーブル（カウンター）8～10名様×3卓<br>個室（カウンター）8～10名様×1卓<br>※ 個室は個室料として飲食代金の10％を申し受けます</small></dd></div>
+      <div><dt>電話番号</dt><dd><a href="tel:0492251581">049-225-1581</a></dd></div>
+      <div><dt>ご予約</dt><dd><a href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネット予約（ホットペッパーグルメ）</a><br><small>ご予約専用フリーダイヤル（<a href="tel:0120251581">0120-25-1581</a>）でも承ります</small></dd></div>
     </dl>
   </div>
 </section>
@@ -190,7 +254,7 @@
   <div class="section__head">
     <p class="kicker reveal">Contact</p>
     <h2 class="heading reveal">お問い合わせ</h2>
-    <p class="lead reveal">ご予約・ご相談は、お電話またはこちらのフォームからお送りください。</p>
+    <p class="lead reveal">ご予約はネット（ホットペッパーグルメ）またはご予約専用フリーダイヤル（<a href="tel:0120251581">0120-25-1581</a>）で承ります。ご不明な点やご相談は、こちらのフォームからお送りください。</p>
   </div>
 
   <form class="form reveal" id="contactForm" novalidate>
@@ -225,28 +289,27 @@
 <footer class="footer">
   <div class="footer__upper">
     <div class="footer__brand">
-      <p class="footer__name">株式会社大都会</p>
-      <p class="footer__store">鉄板焼ケルン　川越<br>埼玉県川越市菅原町23-1 アトランタビル2F</p>
+      <p class="footer__name">鉄板焼ケルン 川越</p>
+      <p class="footer__store">〒350-0046 埼玉県川越市菅原町23-1 アトランタビル2F<br>東武東上線・JR川越駅 東口 徒歩3分<br>ご予約専用フリーダイヤル <a class="footer__tel" href="tel:0120251581">0120-25-1581</a>　TEL <a class="footer__tel" href="tel:0492251581">049-225-1581</a></p>
     </div>
 
-    <dl class="footer__company">
-      <div><dt>会社名</dt><dd>株式会社大都会</dd></div>
-      <div><dt>代表者</dt><dd>伊勢﨑 正雄</dd></div>
-      <div><dt>所在地</dt><dd>〒350-0046 埼玉県川越市菅原町23-1 アトランタビル2F</dd></div>
-      <div><dt>TEL</dt><dd>049-225-1581（FAX 049-225-1585）</dd></div>
-      <div><dt>店舗</dt><dd>鉄板焼ケルン　川越 ／ 鉄板焼 大都会 東京駅八重洲</dd></div>
-      <div><dt>事業内容</dt><dd>飲食店の経営</dd></div>
-    </dl>
-
     <nav class="footer__nav" aria-label="フッターナビゲーション">
-      <a href="#about">コンセプト</a>
-      <a href="#menu">メニュー・ドリンク</a>
+      <a href="concept.html">コンセプト</a>
+      <a href="menu.html">メニュー・ドリンク</a>
       <a href="#access">アクセス</a>
       <a href="#contact">お問い合わせ</a>
+      <a href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ご予約</a>
     </nav>
   </div>
+  <p class="footer__corp">運営会社　株式会社大都会（代表取締役 伊勢﨑 正雄）　系列店　鉄板焼 大都会（東京駅八重洲）</p>
   <p class="footer__copy">© Teppanyaki KÖLN · Kawagoe</p>
 </footer>
+
+<!-- ======= 固定UI（画面右下に常時表示） ======= -->
+<div class="fixed-cta" id="fixedCta">
+  <a class="fixed-cta__btn fixed-cta__btn--reserve" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネット予約</a>
+  <a class="fixed-cta__btn fixed-cta__btn--tel" href="tel:0120251581">お電話</a>
+</div>
 
 <script src="js/main.js"></script>
 </body>

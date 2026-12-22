@@ -119,3 +119,80 @@
 /* --- 「準備中」の札：ワインレッド上でも読めるように --- */
 .wip{ color:var(--ink-mut); border-color:rgba(255,255,255,.4); }
 .req{ color:#fff; border-color:rgba(255,255,255,.55); background:rgba(255,255,255,.12); }
+
+/* ============================================================
+   2026-12 文言・写真の反映に合わせた追加
+============================================================ */
+
+/* --- style.css に直接書かれた金・ベージュ系の色を、ワインレッド上で読める白系に --- */
+.story__body p,
+.chef__text-body p,
+.chef__media dd{ color:var(--ink-mut); }
+.course__note{ color:rgba(255,255,255,.72); }
+.mitem{ border-bottom-color:rgba(255,255,255,.18); }
+.course{ border-bottom-color:rgba(255,255,255,.2); }
+.price-sum__item{ background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,0) 70%); }
+.mnote li::before{ color:#fff; }
+
+/* --- 料金の目安：ケルンはランチ・ディナーの2枠 --- */
+.price-sum--2 .price-sum__inner{ grid-template-columns:repeat(2,minmax(0,1fr)); max-width:760px; }
+@media (max-width:640px){ .price-sum--2 .price-sum__inner{ grid-template-columns:1fr; } }
+
+/* --- コース（内容は箇条書き＋お肉の選択） --- */
+.kcourse__lead{ margin:-6px 0 16px; font-size:14px; line-height:1.95; color:var(--ink-mut); }
+.kcourse__items{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px 28px;
+  font-size:14px; line-height:1.9;
+}
+.kcourse__items li{ padding-left:1.1em; text-indent:-1.1em; }
+.kcourse__items li::before{ content:"●"; font-size:.6em; margin-right:.9em; vertical-align:.25em; color:#fff; opacity:.8; }
+@media (max-width:640px){ .kcourse__items{ grid-template-columns:1fr; } }
+.kcourse__sub{
+  margin:22px 0 2px; padding-top:14px;
+  border-top:1px solid rgba(255,255,255,.18);
+  font-size:13.5px; letter-spacing:.16em; color:#fff;
+}
+.kcourse__sub:first-child{ border-top:0; padding-top:0; margin-top:0; }
+.kcourse__meats .mitem{ padding:12px 0; }
+.mitem__price-in{
+  display:block; margin-top:2px; text-align:right;
+  font-family:var(--sans); font-weight:300; font-size:11px; letter-spacing:.06em; color:var(--ink-mut);
+}
+.kgroup__title{
+  margin:clamp(34px,4vh,46px) 0 0;
+  font-size:clamp(16px,1.8vw,19px); font-weight:600; letter-spacing:.2em;
+}
+.kgroup__link a{ text-decoration:underline; text-underline-offset:3px; }
+
+/* --- ランチセット・お子様メニュー（写真＋一覧） --- */
+.kset{
+  display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:clamp(22px,3.5vw,48px);
+  align-items:start; padding-bottom:clamp(20px,3vh,32px);
+}
+.kset__photo img{ width:100%; aspect-ratio:4/3; object-fit:cover; }
+.kset__title{ font-size:clamp(17px,2vw,22px); font-weight:600; letter-spacing:.16em; margin-bottom:8px; }
+.kset__lead{ font-size:12.5px; line-height:1.9; color:var(--ink-mut); margin-bottom:16px; }
+.kset__tag{
+  display:inline-block; margin-left:10px; padding:1px 8px;
+  font-family:var(--sans); font-size:10.5px; letter-spacing:.1em;
+  border:1px solid rgba(255,255,255,.5); vertical-align:.12em;
+}
+@media (max-width:960px){ .kset{ grid-template-columns:1fr; } }
+
+/* --- ソムリエ紹介の小見出し --- */
+.chef__sub{
+  margin-top:1.8em; font-size:clamp(15px,1.4vw,17px); font-weight:600; letter-spacing:.12em; color:#fff;
+}
+
+/* --- 予約の注意書き --- */
+.pre-open .cta-note{ display:block; text-align:center; margin-top:18px; font-size:12.5px; line-height:1.9; color:var(--ink-mut); }
+
+/* --- トップのキャッチコピー（4行）は1行が長いので、八重洲より少し小さく --- */
+.about .about__text .heading{ font-size:clamp(17px,1.38vw,20px); line-height:1.95; letter-spacing:.03em; }
+@media (max-width:640px){ .about .about__text .heading{ font-size:16px; } }
+.banner__title--sm{ font-size:clamp(24px,3vw,38px); line-height:1.5; }
+
+.pre-open .cta-note::before{ content:none; }
+.pre-open--badges{ background:transparent; }
+.cta-band__memo{ color:rgba(255,255,255,.62); }
+@media (min-width:768px){ .kset__photo{ position:sticky; top:110px; align-self:start; } }

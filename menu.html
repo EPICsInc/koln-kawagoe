@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>メニュー・ドリンク | 鉄板焼ケルン 川越</title>
+<meta name="description" content="鉄板焼ケルン 川越のメニュー・ドリンク。ランチセット・ランチコース、ディナーコース、アラカルト、お子様メニュー、ワインペアリングとドリンクのご案内。">
+<meta name="robots" content="noindex,nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- 共通の構造CSS → ケルンの色を上書き -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/koln.css">
+</head>
+<body>
+
+<!-- ======= Grain overlay ======= -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ======= Header ======= -->
+<header class="header" id="header">
+  <a class="header__logo" href="index.html" aria-label="鉄板焼ケルン">
+    <span class="header__logotext">
+      <span class="header__ja">鉄板焼 ケルン</span>
+      <span class="header__en">Teppanyaki KÖLN</span>
+    </span>
+  </a>
+
+  <nav class="gnav" id="gnav" aria-label="グローバルナビゲーション">
+    <ul class="gnav__list">
+      <li><a href="index.html"><span class="gnav__ja">トップ</span><span class="gnav__en">Top</span></a></li>
+      <li><a href="concept.html"><span class="gnav__ja">コンセプト</span><span class="gnav__en">Concept</span></a></li>
+      <li><a href="menu.html" aria-current="page"><span class="gnav__ja">メニュー・ドリンク</span><span class="gnav__en">Menu &amp; Drink</span></a></li>
+      <li><a href="index.html#access"><span class="gnav__ja">アクセス</span><span class="gnav__en">Access</span></a></li>
+      <li><a href="index.html#contact"><span class="gnav__ja">お問い合わせ</span><span class="gnav__en">Contact</span></a></li>
+    </ul>
+    <a class="btn btn--gold gnav__reserve" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ご予約</a>
+    <a class="gnav__tel" href="tel:0120251581"><small>ご予約専用フリーダイヤル</small>0120-25-1581</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="gnav" aria-label="メニューを開く">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ======= ページヒーロー ======= -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <img class="page-hero__img" src="assets/img/k/menu-hero.jpg" alt="" aria-hidden="true">
+  </div>
+  <div class="page-hero__shade" aria-hidden="true"></div>
+  <div class="page-hero__inner">
+    <p class="page-hero__kicker">Menu / Drink</p>
+    <h1 class="page-hero__title">メニュー／ドリンク</h1>
+    <p class="page-hero__lead">ランチ・ディナーのコースと、アラカルト・お飲み物のご案内です。</p>
+  </div>
+</section>
+
+<!-- ======= パンくず ======= -->
+<nav class="crumb" aria-label="パンくずリスト">
+  <ol class="crumb__list">
+    <li><a href="index.html">トップ</a></li>
+    <li aria-current="page">メニュー・ドリンク</li>
+  </ol>
+</nav>
+
+<!-- ======= 料金の目安（2026-12 先方指定：価格概要と時間を冒頭に） ======= -->
+<section class="price-sum price-sum--2" aria-label="料金と営業時間の目安">
+  <div class="price-sum__inner">
+    <a class="price-sum__item reveal" href="#lunch">
+      <span class="price-sum__name">ランチ<small>Lunch</small></span>
+      <span class="price-sum__time">11:30〜15:00<small>ラストオーダー 14:00</small></span>
+      <span class="price-sum__price"><small>税込</small>3,080<span class="price-sum__u">円</span><span class="price-sum__u">〜</span>31,900<span class="price-sum__u">円</span></span>
+    </a>
+    <a class="price-sum__item reveal" href="#dinner">
+      <span class="price-sum__name">ディナー<small>Dinner</small></span>
+      <span class="price-sum__time">17:00〜22:00<small>ラストオーダー 21:00</small></span>
+      <span class="price-sum__price"><small>税込</small>9,680<span class="price-sum__u">円</span><span class="price-sum__u">〜</span>33,000<span class="price-sum__u">円</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ======= お料理（2026-12-20 先方支給のメニュー。価格は原稿どおり） ======= -->
+<section class="section menu-sec" id="food">
+  <p class="section__ghost" aria-hidden="true">献立</p>
+  <div class="section__head">
+    <p class="kicker reveal">Food</p>
+    <h2 class="heading reveal">お料理</h2>
+  </div>
+
+  <div class="shots reveal">
+    <figure class="shots__item reveal-img"><img src="assets/img/k/dish-wagyu.jpg" alt="鉄板で焼き上げた和牛のステーキ" loading="lazy"></figure>
+    <figure class="shots__item reveal-img"><img src="assets/img/k/dish-lobster.jpg" alt="ロブスターの鉄板焼き" loading="lazy"></figure>
+    <figure class="shots__item reveal-img"><img src="assets/img/k/dish-bouillabaisse.jpg" alt="ケルン特製ブイヤベース" loading="lazy"></figure>
+    <figure class="shots__item reveal-img"><img src="assets/img/k/dish-dessert.jpg" alt="プレートデザート" loading="lazy"></figure>
+  </div>
+
+  <div class="mgroup reveal" id="lunch">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ランチ</h3>
+      <p class="mgroup__meta">11:30 – 15:00（L.O. 14:00）</p>
+    </div>
+
+    <div class="kset">
+      <figure class="kset__photo reveal-img"><img src="assets/img/k/lunch-set.jpg" alt="ランチセット（ステーキ・御飯・お新香・味噌汁・サラダ・冷菓・コーヒー）" loading="lazy"></figure>
+      <div class="kset__body">
+        <h4 class="kset__title">ランチセット</h4>
+        <p class="kset__lead">※ セットメニューには、サラダ・メイン料理・御飯・お新香・味噌汁・冷菓・コーヒー又は紅茶が付きます。</p>
+        <p class="kcourse__sub">国産牛モモ肉ランチセット<span class="kset__tag">平日限定</span></p>
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,800<small>円</small><span class="mitem__price-in">税込 3,080円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,500<small>円</small><span class="mitem__price-in">税込 3,850円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">120g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,200<small>円</small><span class="mitem__price-in">税込 4,620円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">150g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,900<small>円</small><span class="mitem__price-in">税込 5,390円</span></span>
+      </li>
+        </ul>
+        <p class="kcourse__sub">和牛ハンバーグランチセット<span class="kset__tag">平日・予約限定</span></p>
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">和牛ハンバーグ150g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,000<small>円</small><span class="mitem__price-in">税込 3,300円</span></span>
+      </li>
+        </ul>
+        <p class="kcourse__sub">ステーキ・海鮮ランチセット<span class="kset__tag">平日限定</span></p>
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">和牛モモ80g・海老2本・帆立</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,200<small>円</small><span class="mitem__price-in">税込 4,620円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン80g・海老2本・帆立</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">5,500<small>円</small><span class="mitem__price-in">税込 6,050円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ80g・海老2本・帆立</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,000<small>円</small><span class="mitem__price-in">税込 8,800円</span></span>
+      </li>
+        </ul>
+        <p class="kcourse__sub">国産牛ランチセット</p>
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">6,100<small>円</small><span class="mitem__price-in">税込 6,710円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">7,300<small>円</small><span class="mitem__price-in">税込 8,030円</span></span>
+      </li>
+        </ul>
+        <p class="kcourse__sub">黒毛和牛ランチセット</p>
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">7,300<small>円</small><span class="mitem__price-in">税込 8,030円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">11,000<small>円</small><span class="mitem__price-in">税込 12,100円</span></span>
+      </li>
+        </ul>
+        <p class="course__note">※ ステーキにはにんにくチップ付き。</p>
+      </div>
+    </div>
+
+    <h4 class="kgroup__title">ランチコース</h4>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">鉄火（てっか）</h4>
+        <p class="course__price">6,000<small>円〜</small><span class="course__price-in">税込 6,600円〜</span></p>
+      </div>
+      <p class="kcourse__lead">ボリュームたっぷりのお肉を選べるランチコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の焼き前菜</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て130g・にんにくチップ付き）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛モモ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">6,000<small>円</small><span class="mitem__price-in">税込 6,600円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">12,000<small>円</small><span class="mitem__price-in">税込 13,200円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,500<small>円</small><span class="mitem__price-in">税込 15,950円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,000<small>円</small><span class="mitem__price-in">税込 15,400円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">22,000<small>円</small><span class="mitem__price-in">税込 24,200円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は700円（税込770円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">蛍火（けいか）</h4>
+        <p class="course__price">7,300<small>円〜</small><span class="course__price-in">税込 8,030円〜</span></p>
+      </div>
+      <p class="kcourse__lead">海鮮とお肉が楽しめるバランスのとれたランチコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の海鮮鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g・にんにくチップ付き）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">7,300<small>円</small><span class="mitem__price-in">税込 8,030円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">9,500<small>円</small><span class="mitem__price-in">税込 10,450円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">9,500<small>円</small><span class="mitem__price-in">税込 10,450円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">15,000<small>円</small><span class="mitem__price-in">税込 16,500円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は700円（税込770円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">ブイヤベースコース</h4>
+        <p class="course__price">8,500<small>円〜</small><span class="course__price-in">税込 9,350円〜</span></p>
+      </div>
+      <p class="kcourse__lead">ケルン特製ブイヤベースを味わうランチコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>ケルン特製ブイヤベース</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g・にんにくチップ付き）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,500<small>円</small><span class="mitem__price-in">税込 9,350円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,500<small>円</small><span class="mitem__price-in">税込 11,550円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,500<small>円</small><span class="mitem__price-in">税込 11,550円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">16,000<small>円</small><span class="mitem__price-in">税込 17,600円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は700円（税込770円）。</p>
+      <p class="course__note">※ ブイヤベースは11月～3月の期間限定。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">閃火（せんか）</h4>
+        <p class="course__price">9,200<small>円〜</small><span class="course__price-in">税込 10,120円〜</span></p>
+      </div>
+      <p class="kcourse__lead">活鮑の鉄板焼きで満足のランチコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の海鮮料理</li>
+        <li>活鮑の鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g・にんにくチップ付き）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">9,200<small>円</small><span class="mitem__price-in">税込 10,120円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">11,000<small>円</small><span class="mitem__price-in">税込 12,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">11,000<small>円</small><span class="mitem__price-in">税込 12,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">16,500<small>円</small><span class="mitem__price-in">税込 18,150円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は700円（税込770円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">灯火（とうか）</h4>
+        <p class="course__price">17,000<small>円〜</small><span class="course__price-in">税込 18,700円〜</span></p>
+      </div>
+      <p class="kcourse__lead">フォアグラ・活鮑・ロブスター、贅沢を極めたランチコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>フォアグラの鉄板焼き</li>
+        <li>活鮑の鉄板焼き</li>
+        <li>ロブスターの鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯又はガーリックライス・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g・にんにくチップ付き）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">17,000<small>円</small><span class="mitem__price-in">税込 18,700円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">20,000<small>円</small><span class="mitem__price-in">税込 22,000円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">20,000<small>円</small><span class="mitem__price-in">税込 22,000円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">29,000<small>円</small><span class="mitem__price-in">税込 31,900円</span></span>
+      </li>
+      </ul>
+
+    </article>
+  </div>
+
+  <div class="mgroup reveal" id="dinner">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ディナー</h3>
+      <p class="mgroup__meta">17:00 – 22:00（L.O. 21:00）</p>
+    </div>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">スタンダードコース</h4>
+        <p class="course__price">8,800<small>円〜</small><span class="course__price-in">税込 9,680円〜</span></p>
+      </div>
+      <p class="kcourse__lead">海鮮とお肉が楽しめる、バランスのとれたディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の海鮮鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,800<small>円</small><span class="mitem__price-in">税込 9,680円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,500<small>円</small><span class="mitem__price-in">税込 11,550円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は1,000円（税込1,100円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">ブイヤベースコース</h4>
+        <p class="course__price">11,000<small>円〜</small><span class="course__price-in">税込 12,100円〜</span></p>
+      </div>
+      <p class="kcourse__lead">ケルン特製ブイヤベースを味わうディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>ケルン特製ブイヤベース</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">11,000<small>円</small><span class="mitem__price-in">税込 12,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">13,000<small>円</small><span class="mitem__price-in">税込 14,300円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は1,000円（税込1,100円）。</p>
+      <p class="course__note">※ ブイヤベースは11月～3月の期間限定。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">ステーキコース</h4>
+        <p class="course__price">12,000<small>円〜</small><span class="course__price-in">税込 13,200円〜</span></p>
+      </div>
+      <p class="kcourse__lead">ボリュームたっぷり130gのお肉を選べるディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の焼き前菜</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て130g）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">12,000<small>円</small><span class="mitem__price-in">税込 13,200円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,500<small>円</small><span class="mitem__price-in">税込 15,950円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,500<small>円</small><span class="mitem__price-in">税込 15,950円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">21,500<small>円</small><span class="mitem__price-in">税込 23,650円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は1,000円（税込1,100円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">エキスパートコース</h4>
+        <p class="course__price">12,500<small>円〜</small><span class="course__price-in">税込 13,750円〜</span></p>
+      </div>
+      <p class="kcourse__lead">踊る活鮑の鉄板焼きで満足のディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の海鮮鉄板焼き</li>
+        <li>活鮑の鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択（全て80g）</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">12,500<small>円</small><span class="mitem__price-in">税込 13,750円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,500<small>円</small><span class="mitem__price-in">税込 15,950円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">14,500<small>円</small><span class="mitem__price-in">税込 15,950円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">21,000<small>円</small><span class="mitem__price-in">税込 23,100円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は1,000円（税込1,100円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">レジェンドコース</h4>
+        <p class="course__price">16,500<small>円〜</small><span class="course__price-in">税込 18,150円〜</span></p>
+      </div>
+      <p class="kcourse__lead">旨味たっぷりのロブスターで満足のディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>本日の海鮮鉄板焼き</li>
+        <li>ロブスターの鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">16,500<small>円</small><span class="mitem__price-in">税込 18,150円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ80g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">23,000<small>円</small><span class="mitem__price-in">税込 25,300円</span></span>
+      </li>
+      </ul>
+      <p class="course__note">※ ガーリックライスへの変更は1,000円（税込1,100円）。</p>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">プレミアムコース</h4>
+        <p class="course__price">23,000<small>円〜</small><span class="course__price-in">税込 25,300円〜</span></p>
+      </div>
+      <p class="kcourse__lead">フォアグラ・活鮑・ロブスター、贅沢を極めたディナーコース。</p>
+      <ul class="kcourse__items">
+        <li>本日の前菜</li>
+        <li>フォアグラの鉄板焼き</li>
+        <li>活鮑の鉄板焼き</li>
+        <li>ロブスターの鉄板焼き</li>
+        <li>サラダ</li>
+        <li>お好みのステーキ（下記より1種類）</li>
+        <li>御飯又はガーリックライス・お新香・味噌汁</li>
+        <li>プレートデザート</li>
+        <li>コーヒー又は紅茶</li>
+      </ul>
+      <p class="kcourse__sub">お肉の選択</p>
+      <ul class="mlist kcourse__meats">
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン60g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">23,000<small>円</small><span class="mitem__price-in">税込 25,300円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ60g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">30,000<small>円</small><span class="mitem__price-in">税込 33,000円</span></span>
+      </li>
+      </ul>
+
+    </article>
+    <p class="course__note kgroup__link">※ ソムリエ・相原が選ぶワインペアリングは、<a href="#pairing">お飲み物</a>をご覧ください。</p>
+  </div>
+
+  <div class="mgroup reveal" id="alacarte">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">アラカルト</h3>
+      <p class="mgroup__meta">ランチ・ディナー共通</p>
+    </div>
+    <p class="kcourse__sub">前菜・サラダ</p>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">本日のきのこの鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">にんにくチップ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">800<small>円</small><span class="mitem__price-in">税込 880円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">本日の焼野菜</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">900<small>円</small><span class="mitem__price-in">税込 990円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">青菜ベーコン炒め</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">カマンベールチーズの鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,200<small>円</small><span class="mitem__price-in">税込 1,320円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">カマンベールチーズ追加1個</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">400<small>円</small><span class="mitem__price-in">税込 440円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">鉄板で作るだし巻き玉子</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,600<small>円</small><span class="mitem__price-in">税込 1,760円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">フォアグラの鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,000<small>円</small><span class="mitem__price-in">税込 4,400円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ケルンサラダ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+    </ul>
+    <p class="kcourse__sub">海鮮料理</p>
+    <p class="course__note">※ ブイヤベースは11月～3月の期間限定。</p>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">帆立貝のレモンバター</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,000<small>円</small><span class="mitem__price-in">税込 2,200円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">帆立貝のガーリックバター</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,000<small>円</small><span class="mitem__price-in">税込 2,200円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">白身魚の鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,500<small>円</small><span class="mitem__price-in">税込 2,750円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">サーモンの鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,500<small>円</small><span class="mitem__price-in">税込 2,750円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">活鮑の鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">5,500<small>円</small><span class="mitem__price-in">税込 6,050円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ロブスター（半身）の鉄板焼き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,000<small>円</small><span class="mitem__price-in">税込 8,800円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ケルン特製ブイヤベース</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,000<small>円</small><span class="mitem__price-in">税込 4,400円</span></span>
+      </li>
+    </ul>
+    <p class="kcourse__sub">お肉アラカルト</p>
+    <p class="course__note">※ お肉は10g単位でのご注文が可能です。</p>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">埼玉県産 香り豚ロース</span>
+        <span class="mitem__desc">150g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,000<small>円</small><span class="mitem__price-in">税込 3,300円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛モモ</span>
+        <span class="mitem__desc">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">5,000<small>円</small><span class="mitem__price-in">税込 5,500円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛サーロイン</span>
+        <span class="mitem__desc">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">7,500<small>円</small><span class="mitem__price-in">税込 8,250円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">国産牛フィレ</span>
+        <span class="mitem__desc">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,000<small>円</small><span class="mitem__price-in">税込 11,000円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒毛和牛サーロイン</span>
+        <span class="mitem__desc">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,000<small>円</small><span class="mitem__price-in">税込 11,000円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">特選黒毛和牛A5フィレ</span>
+        <span class="mitem__desc">100g</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">17,500<small>円</small><span class="mitem__price-in">税込 19,250円</span></span>
+      </li>
+    </ul>
+    <p class="kcourse__sub">お食事</p>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">お食事セット</span>
+        <span class="mitem__desc">御飯・お新香・味噌汁</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ガーリックライスセット</span>
+        <span class="mitem__desc">お新香・味噌汁付き</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,600<small>円</small><span class="mitem__price-in">税込 1,760円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">鉄板で作るオムライス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,000<small>円</small><span class="mitem__price-in">税込 2,200円</span></span>
+      </li>
+    </ul>
+    <p class="kcourse__sub">デザート</p>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">本日のアイスクリーム</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">400<small>円</small><span class="mitem__price-in">税込 440円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">本日のシャーベット</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">400<small>円</small><span class="mitem__price-in">税込 440円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">鉄板焼きアイスクリーム</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,000<small>円</small><span class="mitem__price-in">税込 2,200円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">コースデザート変更</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">800<small>円</small><span class="mitem__price-in">税込 880円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal" id="kids">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">お子様メニュー</h3>
+      <p class="mgroup__meta">ランチ・ディナー共通</p>
+    </div>
+    <div class="kset">
+      <figure class="kset__photo reveal-img"><img src="assets/img/k/kids-plate.jpg" alt="お子様プレート" loading="lazy"></figure>
+      <div class="kset__body">
+        <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">和風うどん</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">鉄板で作るオムライス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">700<small>円</small><span class="mitem__price-in">税込 770円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">お子様プレート</span>
+        <span class="mitem__desc">ご予約のみ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,300<small>円</small><span class="mitem__price-in">税込 2,530円</span></span>
+      </li>
+        </ul>
+        <p class="kcourse__sub">お子様プレート内容</p>
+        <ul class="kcourse__items">
+          <li>鉄板で作るオムライス</li>
+          <li>ソーセージ</li>
+          <li>海老</li>
+          <li>プチサラダ</li>
+          <li>国産牛薄切り肉50g</li>
+          <li>プレートデザート</li>
+        </ul>
+        <p class="course__note">※ お子様プレートはご予約のみのメニューです。</p>
+      </div>
+    </div>
+  </div>
+
+  <ul class="mnote reveal">
+    <li>表示価格は税抜です。税込価格を併記しています。</li>
+    <li>個室は個室料として飲食代金の10％を申し受けます。</li>
+  </ul>
+</section>
+
+<!-- ======= お飲み物（2026-12-20 先方支給） ======= -->
+<section class="section menu-sec" id="drink">
+  <p class="section__ghost" aria-hidden="true">葡萄酒</p>
+  <div class="section__head">
+    <p class="kicker reveal">Drink</p>
+    <h2 class="heading reveal">お飲み物</h2>
+  </div>
+
+  <div class="shots shots--2 reveal">
+    <figure class="shots__item reveal-img"><img src="assets/img/k/crosslink-drink.jpg" alt="ワインのボトル" loading="lazy"></figure>
+    <figure class="shots__item reveal-img"><img src="assets/img/k/drink-cocktail.jpg" alt="カクテル" loading="lazy"></figure>
+  </div>
+
+  <div class="mgroup reveal" id="pairing">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ワインのペアリングメニュー</h3>
+    </div>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">アイハラ セレクト with MOËT “3”</h4>
+        <p class="course__price">3,700<small>円</small><span class="course__price-in">税込 4,070円</span></p>
+      </div>
+      <p class="kcourse__lead">名物ソムリエ・相原が選んだ3杯のグラスワインセット。</p>
+      <ul class="kcourse__items">
+        <li>モエ・エ・シャンドン モエ アンペリアル</li>
+        <li>白ワイン</li>
+        <li>赤ワイン</li>
+      </ul>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">アイハラ セレクト with MOËT “4”</h4>
+        <p class="course__price">4,600<small>円</small><span class="course__price-in">税込 5,600円</span></p>
+      </div>
+      <p class="kcourse__lead">名物ソムリエ・相原が選んだ4杯のグラスワインセット。</p>
+      <ul class="kcourse__items">
+        <li>モエ・エ・シャンドン モエ アンペリアル</li>
+        <li>白ワイン　2杯</li>
+        <li>赤ワイン　1杯</li>
+      </ul>
+    </article>
+    <article class="course kcourse">
+      <div class="course__head">
+        <h4 class="course__name">アイハラ セレクト with MOËT “5”</h4>
+        <p class="course__price">5,500<small>円</small><span class="course__price-in">税込 6,050円</span></p>
+      </div>
+      <p class="kcourse__lead">名物ソムリエ・相原が選んだ5杯のグラスワインセット。</p>
+      <ul class="kcourse__items">
+        <li>モエ・エ・シャンドン モエ アンペリアル</li>
+        <li>白ワイン　2杯</li>
+        <li>赤ワイン　2杯</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">白ワイン</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">DB セミヨン・シャルドネ</span>
+        <span class="mitem__desc">オーストラリア／グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">900<small>円</small><span class="mitem__price-in">税込 990円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">DB セミヨン・シャルドネ</span>
+        <span class="mitem__desc">オーストラリア／カラフェ500ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,200<small>円</small><span class="mitem__price-in">税込 3,520円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">アルモニー・シャルドネ</span>
+        <span class="mitem__desc">フランス／グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,600<small>円</small><span class="mitem__price-in">税込 1,760円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">アルモニー・シャルドネ</span>
+        <span class="mitem__desc">フランス／ボトル750ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,200<small>円</small><span class="mitem__price-in">税込 9,020円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">赤ワイン</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">DB シラーズ・カベルネ</span>
+        <span class="mitem__desc">オーストラリア／グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">900<small>円</small><span class="mitem__price-in">税込 990円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">DB シラーズ・カベルネ</span>
+        <span class="mitem__desc">オーストラリア／カラフェ500ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,200<small>円</small><span class="mitem__price-in">税込 3,520円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">シバリス・カベルネ・ソーヴィニヨン</span>
+        <span class="mitem__desc">チリ／グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,500<small>円</small><span class="mitem__price-in">税込 1,650円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">シバリス・カベルネ・ソーヴィニヨン</span>
+        <span class="mitem__desc">チリ／ボトル750ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">7,000<small>円</small><span class="mitem__price-in">税込 7,700円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">アミラル</span>
+        <span class="mitem__desc">フランス／グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,600<small>円</small><span class="mitem__price-in">税込 1,760円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">スパークリングワイン</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">ヴァルディヴィエソ リミテッド ブリュット</span>
+        <span class="mitem__desc">375ml・チリ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">3,200<small>円</small><span class="mitem__price-in">税込 3,520円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ナターレ ヴェルガ モスカート</span>
+        <span class="mitem__desc">750ml・イタリア</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">5,500<small>円</small><span class="mitem__price-in">税込 6,050円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ウンドラーガ ブリュット</span>
+        <span class="mitem__desc">750ml・チリ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">6,400<small>円</small><span class="mitem__price-in">税込 7,040円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ロジャーグラート カヴァ ブリュット ロゼ</span>
+        <span class="mitem__desc">750ml・スペイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,200<small>円</small><span class="mitem__price-in">税込 9,020円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ロジャーグラート エキストラ ブリュット</span>
+        <span class="mitem__desc">750ml・スペイン</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">9,100<small>円</small><span class="mitem__price-in">税込 10,010円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">J.L.ヴェルノン ブリュット ブランドグラン グランクリュ</span>
+        <span class="mitem__desc">375ml・フランス・シャンパーニュ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">10,000<small>円</small><span class="mitem__price-in">税込 11,000円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ミッシェル ドゥミエール ブリュット</span>
+        <span class="mitem__desc">750ml・フランス・シャンパーニュ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">19,000<small>円</small><span class="mitem__price-in">税込 20,900円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ビール</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">ガッフェルケルシュ</span>
+        <span class="mitem__desc">330ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ビットブルガー</span>
+        <span class="mitem__desc">330ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ケストリッツァー</span>
+        <span class="mitem__desc">330ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">キリンラガービール</span>
+        <span class="mitem__desc">中瓶500ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">エビスビール</span>
+        <span class="mitem__desc">中瓶500ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">エーデルピルス樽生</span>
+        <span class="mitem__desc">ハーフグラス200ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">エーデルピルス樽生</span>
+        <span class="mitem__desc">グラス300ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ウイスキー</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">IWハーパー</span>
+        <span class="mitem__desc">バーボン／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ジャックダニエル</span>
+        <span class="mitem__desc">テネシー／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ジャックダニエル テネシーファイヤー</span>
+        <span class="mitem__desc">テネシー／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">シーバスリーガル12年</span>
+        <span class="mitem__desc">スコッチ／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,500<small>円</small><span class="mitem__price-in">税込 1,650円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">白州シングルモルト</span>
+        <span class="mitem__desc">ジャパニーズ／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,300<small>円</small><span class="mitem__price-in">税込 2,530円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">山崎シングルモルト</span>
+        <span class="mitem__desc">ジャパニーズ／シングル30ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">2,800<small>円</small><span class="mitem__price-in">税込 3,080円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">カクテル</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">カシスソーダ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">カシスオレンジ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ジントニック</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ジンフィズ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ピーチフィズ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ファジーネーブル</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">パライソオレンジ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">モスコミュール</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">日本酒</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">立山</span>
+        <span class="mitem__desc">一合徳利</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,100<small>円</small><span class="mitem__price-in">税込 1,210円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">立山</span>
+        <span class="mitem__desc">4合瓶</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">4,000<small>円</small><span class="mitem__price-in">税込 4,400円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">焼酎・サワー</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">二階堂 吉四六（麦）</span>
+        <span class="mitem__desc">グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,600<small>円</small><span class="mitem__price-in">税込 1,760円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">二階堂 吉四六（麦）</span>
+        <span class="mitem__desc">4合瓶</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">8,000<small>円</small><span class="mitem__price-in">税込 8,800円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">白岳 しろ（米）</span>
+        <span class="mitem__desc">グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">白岳 しろ（米）</span>
+        <span class="mitem__desc">4合瓶</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">6,400<small>円</small><span class="mitem__price-in">税込 7,040円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒霧島（芋）</span>
+        <span class="mitem__desc">グラス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">黒霧島（芋）</span>
+        <span class="mitem__desc">4合瓶</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">6,400<small>円</small><span class="mitem__price-in">税込 7,040円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ウーロンハイ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">レモンサワー</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ノンアルコール</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">アサヒドライゼロクリーミー</span>
+        <span class="mitem__desc">ノンアルコールビール／330ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,000<small>円</small><span class="mitem__price-in">税込 1,100円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ビア・デザミー・ブロンド</span>
+        <span class="mitem__desc">ノンアルコールビール／330ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,400<small>円</small><span class="mitem__price-in">税込 1,540円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ヴィンテンス・シャルドネ</span>
+        <span class="mitem__desc">ノンアルコールワイン／200ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ヴィンテンス・メルロー</span>
+        <span class="mitem__desc">ノンアルコールワイン／200ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">デュク・ドゥ・モンターニュ・ロゼ</span>
+        <span class="mitem__desc">ノンアルコールスパークリング／200ml</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">1,300<small>円</small><span class="mitem__price-in">税込 1,430円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="mgroup reveal">
+    <div class="mgroup__head">
+      <h3 class="mgroup__title">ソフトドリンク</h3>
+    </div>
+    <ul class="mlist">
+      <li class="mitem">
+        <span class="mitem__name">ウーロン茶</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">500<small>円</small><span class="mitem__price-in">税込 550円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">オレンジジュース</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">りんごジュース</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">カルピス</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">コカ・コーラ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">ジンジャーエール</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">メロンソーダ</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">600<small>円</small><span class="mitem__price-in">税込 660円</span></span>
+      </li>
+      <li class="mitem">
+        <span class="mitem__name">サンペレグリノ</span>
+        <span class="mitem__desc">炭酸入りミネラルウォーター</span>
+        <span class="mitem__leader" aria-hidden="true"></span>
+        <span class="mitem__price">800<small>円</small><span class="mitem__price-in">税込 880円</span></span>
+      </li>
+    </ul>
+  </div>
+
+  <ul class="mnote reveal">
+    <li>表示価格は税抜です。税込価格を併記しています。</li>
+    <li>仕入れ状況により、メニュー内容が変更になる場合がございます。</li>
+  </ul>
+</section>
+
+<!-- ======= コンセプトページへの相互導線 ======= -->
+<section class="section crosslink-sec">
+  <a class="crosslink crosslink--photo reveal" href="concept.html">
+    <span class="crosslink__photo"><img src="assets/img/k/story-logo.jpg" alt="" loading="lazy" aria-hidden="true"></span>
+    <span class="crosslink__text">
+      <span class="crosslink__en">Concept</span>
+      <span class="crosslink__title">コンセプト</span>
+      <span class="crosslink__desc">大都会とケルンの物語・ソムリエ紹介はこちら</span>
+    </span>
+    <span class="crosslink__btn">コンセプトを見る<span class="crosslink__arrow" aria-hidden="true">→</span></span>
+  </a>
+</section>
+
+<!-- ======= ご予約導線（全ページ共通CTA帯） ======= -->
+<section class="cta-band" id="reserve">
+  <div class="cta-band__inner">
+    <p class="kicker reveal">Information</p>
+    <h2 class="cta-band__title reveal">ご予約のご案内</h2>
+    <div class="pre-open__cta reveal">
+      <div class="cta-item">
+        <a class="btn btn--gold btn--lg" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネットでご予約</a>
+      </div>
+      <div class="cta-item">
+        <a class="btn btn--line btn--lg btn--tel" href="tel:0120251581">お電話でのご予約<span class="btn__tel">0120-25-1581</span></a>
+      </div>
+    </div>
+    <p class="cta-band__memo reveal">※ ネットでのご予約はホットペッパーグルメ（外部サイト）へ移動します。当日および11名様以上のご予約は、お電話でお問い合わせください。</p>
+  </div>
+</section>
+
+<!-- ======= Footer ======= -->
+<footer class="footer">
+  <div class="footer__upper">
+    <div class="footer__brand">
+      <p class="footer__name">鉄板焼ケルン 川越</p>
+      <p class="footer__store">〒350-0046 埼玉県川越市菅原町23-1 アトランタビル2F<br>東武東上線・JR川越駅 東口 徒歩3分<br>ご予約専用フリーダイヤル <a class="footer__tel" href="tel:0120251581">0120-25-1581</a>　TEL <a class="footer__tel" href="tel:0492251581">049-225-1581</a></p>
+    </div>
+
+    <nav class="footer__nav" aria-label="フッターナビゲーション">
+      <a href="concept.html">コンセプト</a>
+      <a href="menu.html">メニュー・ドリンク</a>
+      <a href="index.html#access">アクセス</a>
+      <a href="index.html#contact">お問い合わせ</a>
+      <a href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ご予約</a>
+    </nav>
+  </div>
+  <p class="footer__corp">運営会社　株式会社大都会（代表取締役 伊勢﨑 正雄）　系列店　鉄板焼 大都会（東京駅八重洲）</p>
+  <p class="footer__copy">© Teppanyaki KÖLN · Kawagoe</p>
+</footer>
+
+<!-- ======= 固定UI（画面右下に常時表示） ======= -->
+<div class="fixed-cta" id="fixedCta">
+  <a class="fixed-cta__btn fixed-cta__btn--reserve" href="https://www.hotpepper.jp/strJ004445371/yoyaku/" target="_blank" rel="noopener">ネット予約</a>
+  <a class="fixed-cta__btn fixed-cta__btn--tel" href="tel:0120251581">お電話</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

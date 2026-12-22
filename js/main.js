@@ -69,14 +69,18 @@
   }
 
   /* ---------------------------------------------- reveal on scroll */
+  // 18%が見えたら表示。ただしスマホで画面より縦長になる要素（コース一覧など）は
+  // 18%が画面に収まらず永久に表示されないため、画面の1/4以上が埋まった時点でも表示する。
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
-      if (e.isIntersecting) {
+      const enough = e.intersectionRatio >= 0.18 ||
+                     e.intersectionRect.height >= window.innerHeight * 0.25;
+      if (e.isIntersecting && enough) {
         e.target.classList.add('is-visible');
         io.unobserve(e.target);
       }
     });
-  }, { threshold: 0.18, rootMargin: '0px 0px -6% 0px' });
+  }, { threshold: [0, 0.05, 0.1, 0.18], rootMargin: '0px 0px -6% 0px' });
   document.querySelectorAll('.reveal, .reveal-img').forEach(el => io.observe(el));
 
   /* ---------------------------------------------- parallax */

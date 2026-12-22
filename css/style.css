@@ -1,6 +1,6 @@
 @charset "UTF-8";
 /* ============================================================
-   鉄板焼ケルン 川越 — 構造CSS（色は css/koln.css で上書き）
+   鉄板焼 大都会 東京駅八重洲店 — mock
    black / classic / retro-luxury / smoke
 ============================================================ */
 
@@ -465,7 +465,7 @@ body.is-loaded .hero__brand{ opacity:1; transform:translateY(0); }
 /* subtle single reservation dial (bottom-right) */
 .hero__reserve{
   position:absolute; right:clamp(18px,3.4vw,54px); bottom:clamp(26px,5vh,60px);
-  width:clamp(102px,10vw,130px); height:clamp(102px,10vw,130px);
+  width:clamp(78px,7vw,96px); height:clamp(78px,7vw,96px);
   display:grid; place-items:center;
   border-radius:50%; border:1px solid var(--gold);
   background:rgba(8,7,5,.55);
@@ -477,13 +477,13 @@ body.is-loaded .hero__reserve{ opacity:1; }
   background:linear-gradient(100deg,var(--gold-deep),var(--gold));
   transform:scale(1.05);
 }
-.hero__reserve-in{ display:flex; flex-direction:column; align-items:center; gap:5px; }
+.hero__reserve-in{ display:flex; flex-direction:column; align-items:center; gap:3px; }
 .hero__reserve small{
-  font-family:var(--serif-en); font-size:12px; letter-spacing:.24em;
+  font-family:var(--serif-en); font-size:10.5px; letter-spacing:.2em;
   color:var(--gold); transition:color .5s var(--ease);
 }
 .hero__reserve strong{
-  font-family:var(--serif-ja); font-size:14px; font-weight:600; letter-spacing:.12em;
+  font-family:var(--serif-ja); font-size:13px; font-weight:600; letter-spacing:.1em;
   color:var(--ink); transition:color .5s var(--ease);
 }
 .hero__reserve:hover small,
@@ -1327,6 +1327,33 @@ body.is-loaded .hero__reserve{ opacity:1; }
   margin-bottom:clamp(44px,5.5vh,64px);
 }
 .mgroup:last-of-type{ margin-bottom:0; }
+
+/* クリスマス限定（期間限定の枠を金の罫で囲んで目立たせる） */
+.mgroup--xmas{
+  border:1px solid var(--gold);
+  padding:clamp(22px,3vw,34px) clamp(18px,3vw,36px) clamp(26px,3vw,38px);
+  background:linear-gradient(180deg, rgba(201,164,92,.09), rgba(201,164,92,.02));
+}
+.mgroup--xmas .mgroup__title{ color:var(--gold); }
+.xmas__period{
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px;
+  margin:-4px 0 26px;
+  font-size:14px; letter-spacing:.08em; line-height:1.8;
+}
+.xmas__period strong{ color:var(--gold); font-weight:600; }
+.xmas__tag{
+  display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px;
+  margin:-6px 0 20px;
+  font-size:13px; letter-spacing:.06em; line-height:1.8;
+}
+.xmas__tag strong{ color:var(--gold); font-weight:600; }
+.xmas__label{
+  display:inline-block;
+  font-family:var(--sans); font-weight:400;
+  font-size:11px; letter-spacing:.2em;
+  color:var(--bg); background:var(--gold);
+  padding:3px 10px;
+}
 .mgroup__head{
   display:flex; flex-wrap:wrap; align-items:baseline;
   justify-content:space-between; gap:12px;
@@ -1539,7 +1566,8 @@ body.is-loaded .hero__reserve{ opacity:1; }
   .insta__grid{
     grid-template-columns:none;
     grid-auto-flow:column;
-    grid-auto-columns:48%;
+    /* 2枚ぴったりだと続きがあると気づけないため、3枚目の端をのぞかせる */
+    grid-auto-columns:42%;
     gap:10px;
     overflow-x:auto;
     overscroll-behavior-x:contain;
@@ -1868,3 +1896,118 @@ body.is-loaded .hero__reserve{ opacity:1; }
   text-align:right;
 }
 .mitem__price small{ font-size:.62em; margin-left:2px; }
+
+/* =============================================
+   2026-12 先方修正：予約導線・電話番号・料金の目安・物語・会社情報
+   ============================================= */
+/* ヘッダーの電話番号 */
+.gnav__tel{
+  display:flex; flex-direction:column; align-items:flex-start;
+  font-family:var(--serif-en); font-size:17px; letter-spacing:.1em; line-height:1.3;
+  color:var(--ink); white-space:nowrap;
+  transition:color .35s;
+}
+.gnav__tel small{ font-family:var(--sans); font-size:11px; letter-spacing:.14em; color:var(--gold); }
+.gnav__tel:hover{ color:var(--gold); }
+@media (max-width:960px){ .gnav__tel{ align-items:center; font-size:22px; } }
+
+/* 予約ボタン：電話 */
+.btn--tel{ display:inline-flex; flex-direction:column; align-items:center; line-height:1.5; }
+.btn__tel{ font-family:var(--serif-en); font-size:1.25em; letter-spacing:.12em; }
+
+/* 料金の目安（トップ・メニュー共通） */
+.price-sum{ padding:clamp(40px,6vh,64px) clamp(20px,5vw,72px); }
+.price-sum__inner{
+  max-width:1100px; margin:0 auto;
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,24px);
+}
+.price-sum__item{
+  display:flex; flex-direction:column; gap:10px; text-align:center;
+  padding:clamp(22px,3vw,32px) 16px;
+  border:1px solid var(--gold-line);
+  background:linear-gradient(160deg, rgba(201,164,92,.07), rgba(201,164,92,0) 70%);
+  transition:border-color .4s, background .4s;
+}
+.price-sum__item:hover{ border-color:var(--gold); }
+.price-sum__name{ font-size:clamp(19px,2vw,23px); font-weight:600; letter-spacing:.18em; }
+.price-sum__name small{
+  display:block; margin-top:4px;
+  font-family:var(--serif-en); font-style:italic; font-weight:400;
+  font-size:12.5px; letter-spacing:.26em; color:var(--gold);
+}
+.price-sum__time{ font-size:16px; letter-spacing:.08em; }
+.price-sum__time small{ display:block; font-size:13px; color:var(--ink-mut); }
+.price-sum__price{ font-family:var(--serif-en); font-size:clamp(20px,2.2vw,25px); letter-spacing:.06em; color:var(--gold); }
+.price-sum__price small{ display:block; font-family:var(--sans); font-size:12.5px; letter-spacing:.14em; color:var(--ink-mut); }
+@media (max-width:640px){ .price-sum__inner{ grid-template-columns:1fr; } }
+.pre-open--badges{ padding-top:0; }
+
+/* 大都会の物語 */
+.story__body p{ font-size:clamp(15px,1.25vw,16.5px); line-height:2.1; color:#cfc7b4; margin-bottom:1.1em; }
+.story__en{
+  margin-top:clamp(24px,4vh,40px);
+  font-family:var(--serif-en); font-style:italic;
+  font-size:clamp(14px,1.4vw,17px); letter-spacing:.24em; line-height:2;
+  color:var(--gold);
+}
+
+/* 料理長：本文とメディア出演歴 */
+.chef__text-body p{ font-size:clamp(15px,1.2vw,16px); line-height:2.1; color:#cfc7b4; margin-top:1.2em; }
+.chef__media{ margin-top:clamp(24px,4vh,36px); padding-top:20px; border-top:1px solid var(--gold-line); }
+.chef__media-title{ font-size:14.5px; letter-spacing:.2em; color:var(--gold); margin-bottom:10px; }
+.chef__media dl div{ display:grid; grid-template-columns:64px 1fr; gap:12px; padding:6px 0; font-size:14.5px; line-height:1.9; }
+.chef__media dt{ color:var(--ink); letter-spacing:.14em; }
+.chef__media dd{ color:#cfc7b4; }
+.chef__grid{ align-items:start; }
+
+/* 固定ボタン：電話 */
+.fixed-cta__btn--tel{ color:var(--gold); }
+
+/* フッター：会社情報は小さく1行 */
+.footer__upper{ grid-template-columns:minmax(0,3fr) minmax(0,1fr); }
+.footer__name{ font-size:20px; letter-spacing:.2em; }
+.footer__tel{ color:var(--ink); }
+.footer__tel:hover{ color:var(--gold); }
+.footer__corp{
+  max-width:1440px; margin:0 auto 14px;
+  text-align:center; font-size:12px; letter-spacing:.06em; line-height:1.9;
+  color:#6d6552;
+}
+@media (max-width:960px){ .footer__upper{ grid-template-columns:1fr; } }
+
+/* 料理長：集合写真＋鉄板前の写真2枚（2026-12-21） */
+.chef__grid{ grid-template-columns:minmax(0,5fr) minmax(0,6fr); }
+.chef__photos{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.chef__photo--main{ grid-column:1 / -1; }
+.chef__photo img{ width:100%; aspect-ratio:3/2; object-fit:cover; }
+@media (max-width:960px){ .chef__grid{ grid-template-columns:1fr; } }
+
+/* 予約ボタン2つを同じ大きさにそろえる */
+.pre-open__cta{ align-items:stretch; }
+.pre-open__cta .cta-item{ align-items:stretch; }
+.pre-open__cta .btn--lg{
+  flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center;
+  min-width:260px; min-height:84px; text-align:center; line-height:1.5;
+}
+/* 電話番号の数字を、基本情報と同じ形（高さのそろった数字）にする */
+.btn__tel, .gnav__tel{ font-family:var(--serif-ja); font-variant-numeric:lining-nums; }
+.btn__tel{ font-size:1.15em; letter-spacing:.1em; }
+
+/* 料金の目安：「円」「〜」を数字に合わせて小さく */
+.price-sum__u{ font-family:var(--serif-ja); font-size:.72em; letter-spacing:.04em; margin:0 .08em; }
+
+/* コンセプトページ：メニュー・ドリンクへの導線に写真 */
+.crosslink--photo{ flex-wrap:nowrap; }
+.crosslink__photo{ flex:0 0 clamp(220px,34%,400px); overflow:hidden; align-self:stretch; }
+.crosslink__photo img{ width:100%; height:100%; min-height:180px; aspect-ratio:16/10; object-fit:cover; filter:saturate(.9) brightness(.8); transition:transform 1.6s var(--ease), filter .7s ease; }
+.crosslink--photo:hover .crosslink__photo img{ transform:scale(1.05); filter:saturate(.95) brightness(.9); }
+.crosslink--photo .crosslink__text{ flex:1; }
+@media (max-width:960px){
+  .crosslink--photo{ flex-wrap:wrap; }
+  .crosslink__photo{ flex:0 0 100%; }
+  .crosslink__photo img{ min-height:0; }
+}
+/* 写真2枚並び（肉＋ドリンク） */
+.crosslink__photo--two{ display:grid; grid-template-columns:1fr 1fr; gap:8px; flex:0 0 clamp(300px,46%,560px); }
+.crosslink__photo--two img{ aspect-ratio:4/3; height:auto; min-height:0; }
+@media (max-width:960px){ .crosslink__photo--two{ flex:0 0 100%; } }
