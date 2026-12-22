@@ -196,3 +196,6 @@
 .pre-open--badges{ background:transparent; }
 .cta-band__memo{ color:rgba(255,255,255,.62); }
 @media (min-width:768px){ .kset__photo{ position:sticky; top:110px; align-self:start; } }
+
+/* ケルンにはグランドオープンの帯がないため、ヘッダー上の帯の高さを0にする */
+:root{ --announce-h:0px; }
