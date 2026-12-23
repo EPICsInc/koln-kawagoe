@@ -133,7 +133,8 @@
     const hint   = document.getElementById('formHint');
 
     const mailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
-    const telOk  = v => v === '' || /^[0-9]+$/.test(v);
+    // 電話番号は必須（ハイフンあり・なし、どちらでも可。10〜11桁）
+    const telOk  = v => /^[0-9]{10,11}$/.test(v.replace(/[-\s]/g, ''));
 
     const validators = [
       { el: nameEl, ok: () => nameEl.value.trim() !== '' },
