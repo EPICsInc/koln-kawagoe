@@ -226,3 +226,11 @@
 .kpark__note{ margin-top:12px; font-size:13px; }
 @media (max-width:960px){ .kpark__grid{ grid-template-columns:1fr; } }
 @media (min-width:961px){ .chef__photos--two{ position:sticky; top:110px; align-self:start; } }
+
+/* --- コース内容：八重洲と同じ「前菜　〇〇」の縦一列（2026-12-25 先方指示） --- */
+.kcourse__list{ margin:22px 0 0; padding:20px 0 24px; border-top:1px solid rgba(255,255,255,.22); }
+.kcourse__list .course__row{ grid-template-columns:110px 1fr; }
+.kcourse__list .course__row dt{ color:rgba(255,255,255,.75); }
+@media (max-width:640px){ .kcourse__list .course__row{ grid-template-columns:76px 1fr; gap:12px; } }
+/* ペアリング・お子様プレートの内容も、縦一列に並べる */
+.kcourse__items{ grid-template-columns:1fr; }
