@@ -227,10 +227,18 @@
 @media (max-width:960px){ .kpark__grid{ grid-template-columns:1fr; } }
 @media (min-width:961px){ .chef__photos--two{ position:sticky; top:110px; align-self:start; } }
 
-/* --- コース内容：八重洲と同じ「前菜　〇〇」の縦一列（2026-12-25 先方指示） --- */
-.kcourse__list{ margin:22px 0 0; padding:20px 0 24px; border-top:1px solid rgba(255,255,255,.22); }
-.kcourse__list .course__row{ grid-template-columns:110px 1fr; }
-.kcourse__list .course__row dt{ color:rgba(255,255,255,.75); }
-@media (max-width:640px){ .kcourse__list .course__row{ grid-template-columns:76px 1fr; gap:12px; } }
+/* --- コース内容：既存の川越サイトと同じ並び方（料理を順に1列・お肉の選択はサラダの次）2026-12-25 先方指示 --- */
+.kflow__head{
+  margin:22px 0 10px; padding-top:18px; border-top:1px solid rgba(255,255,255,.22);
+  font-size:13.5px; letter-spacing:.16em; color:#fff;
+}
+.kflow{ display:flex; flex-direction:column; gap:8px; font-size:14px; line-height:1.9; }
+.kflow > li{ padding-left:1.1em; text-indent:-1.1em; }
+.kflow > li::before{ content:"●"; font-size:.6em; margin-right:.9em; vertical-align:.25em; color:#fff; opacity:.8; }
+.kflow > li.kflow__meat{ padding:6px 0 4px 1.1em; text-indent:0; }
+.kflow > li.kflow__meat::before{ content:none; }
+.kflow__meat-title{ margin-left:-1.1em; font-size:13.5px; color:var(--gold, #c9a96e); }
+.kflow__meat .kcourse__meats{ margin-top:2px; }
+.kflow__note{ display:block; text-indent:0; font-size:12.5px; color:var(--ink-mut); }
 /* ペアリング・お子様プレートの内容も、縦一列に並べる */
 .kcourse__items{ grid-template-columns:1fr; }
